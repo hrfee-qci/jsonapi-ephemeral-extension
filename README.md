@@ -4,7 +4,7 @@ This extension provides means to indicate ephemerality of resource objects.
 
 The [JSON:API 1.1 specification](https://jsonapi.org/format/#document-resource-object-identification) indicates that resources objects **MUST** contain an ID member, but the existence of this field may falsly imply the object can be addressed, or that the object persists. 
 
-This extension adds an `ephemeral:ephemeral` boolean member, which should indicate to the client that the resource should be assumed to be addressable or persistent.
+This extension adds an `ephemeral:ephemeral` boolean member, which should indicate to the client that the resource should not be assumed to be addressable or persistent.
 
 # URI 
 
